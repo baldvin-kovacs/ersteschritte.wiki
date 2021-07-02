@@ -8,27 +8,27 @@
 
 ### Befehle
 
-- In einem Ordner zu gehen:
+- In einen Ordner gehen:
   - `cd Pfad`
     - Pfad: `Ordner/Ordner`, `../Ordner`, usw.
-- Special Pfaden:
+- Spezialpfade:
   - `~` - Benutzerverzeichnis
   - `.` - aktuelle Verzeichnis 
 - Zu sehen, was es für Dateien in einem Ordner gibt:
   - `ls [Pfad]` - `[...]` bedeutet "optional", man kann es auch ohne Pfad nutzen.
-  - `ls -F [Pfad]` - zeigt die Typen, z.B. `foo/` bei Ordnern, `bar*` bei ausführbar Dateien.
-- Einen Ordner zu erstellen:
+  - `ls -F [Pfad]` - zeigt die Typen, z.B. `foo/` bei Ordnern, `bar*` bei ausführbaren Dateien.
+- Einen Ordner erstellen:
   - `mkdir Pfad`
-- Alle Dateien und Ordnern in einem besonderer Ordner aufzulisten:
+- Alle Dateien und Ordner in einem besonderen Ordner auflisten:
   - `find Pfad`
     - Oft benutzt als `find .`
-- Ein Datei zu lesen:
+- Eine Datei lesen:
   - `less Datei`
     - Um das Less-Programm zu beenden: tippe `q`
-    - Um etwas zu finden: tippe `/`, dann ein sogenannte "regular-expression", dann Enter.
-- Ein Datei einfach auszudrucken:
+    - Um etwas zu finden: tippe `/`, dann eine sogenannte "regular-expression", dann Enter.
+- Ein Datei einfach zeigen:
   -  `cat Datei`
-- Die ausgabe von einem programm als eingabe für ein anderen zu nutzen:
+- Die Ausgabe von einem Programm als Eingabe für ein anderes zu nutzen:
   - `find Pfad | less`
 
 ### Dateien zu erstellen
