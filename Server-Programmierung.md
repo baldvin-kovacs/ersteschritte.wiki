@@ -84,4 +84,44 @@ Host: www.index.hu [Enter]
 - Nutz den `|` Operator, um den Output von dem `cat` in `nc` zu schicken.
 - Nutz `nc` mit Parametern `www.index.hu` und `80`.
 
-  
+# 2021-07-08
+
+## Ein Datenbank-Software installieren
+
+```
+apt-cache search mysql | grep '^mysql'
+sudo apt-get install mysql-server mysql-client
+sudo service mysql start
+```
+
+### Privilegen für einen normalen Benutzer einstellen
+
+```
+$ sudo mysql
+mysql> CREATE USER 'your_name'@'localhost' IDENTIFIED BY 'xxx';
+mysql> GRANT ALL PRIVILEGES ON *.* TO 'your_name'@'localhost';
+mysql> \q
+```
+
+Jetzt können wir immer mysql in unseren eigenen Namen started:
+
+```
+mysql -p
+```
+
+Wir erstellen eine neue Datenbank, schreiben etwas Daten hinein, und lesen es zurück:
+
+```
+CREATE DATABASE probe;
+USE probe;
+CREATE TABLE worter (deutsch TEXT, port TEXT);
+
+INSERT INTO worter (deutsch, port) VALUES ('exit', 'xxxx');
+
+SELECT * FROM worter;
+```
+
+# 2021-07-09
+
+Das Ziel ist ein Programm zu schreiben, dass eine Datei einlest, und die Zeile wie Wörter-paaren interpretiert, und sie in der Datenbank schreibt.
+
